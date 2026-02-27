@@ -1,0 +1,13 @@
+TÀI LIỆU THAM KHẢO
+
+1. W3Schools. (n.d.). Giới thiệu về MySQL. Truy cập ngày 01/10/2025. Truy cập tại: https://www.w3schools.com/mysql/mysql_intro.asp
+
+2. Apache Software Foundation. (n.d.). Apache Spark™ – Unified engine for large-scale data analytics. Truy cập ngày 01/10/2025. Truy cập tại: https://spark.apache.org/
+
+3. Amazon Web Services (AWS). (n.d.). Apache Hive là gì? Truy cập ngày 05/10/2025. Truy cập tại: https://aws.amazon.com/vi/what-is/apache-hive/
+
+4. GeeksforGeeks. (06/08/2025). Introduction to Apache Pig. Truy cập ngày 05/10/2025. Truy cập tại: https://www.geeksforgeeks.org/linux-unix/introduction-to-apache-pig/
+
+5. Amazon Web Services (AWS). (n.d.). Hadoop là gì? Truy cập ngày 10/10/2025. Truy cập tại: https://aws.amazon.com/what-is/hadoop/
+
+6. Big Data Concepts, Technology, and Architecture (PDF). big-data-concepts-technology-and-architecture-9781119701828_compress.pdf
